@@ -23,3 +23,11 @@ def main():
 if __name__ == "__main__":
     main()
 
+# API 配置
+SILICONFLOW_API_KEY="sk-***"
+SILICONFLOW_API_BASE="https://api.siliconflow.cn/v1"
+
+# 模型选择（改这里就能切换）
+MODEL_NAME=Qwen/Qwen2.5-72B-Instruct
+# MODEL_NAME=Pro/deepseek-ai/DeepSeek-R1
+
